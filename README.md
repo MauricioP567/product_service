@@ -122,34 +122,32 @@ python-dotenv could not parse statement
 Solución aplicada: El archivo .env tenía un formato incorrecto o caracteres BOM. Se solucionó guardándolo estrictamente en UTF-8 sin BOM y eliminando comillas en los valores.
 
 
-## Evidencias
-
 ### 1. Proyecto Django Funcional
 Estructura del proyecto y archivos principales en VS Code.
-./capturas/01_estructura.png
+![Estructura del proyecto y archivos principales en VS Code](./capturas/01_estructura.png)
 
 ### 2. Dockerfile Optimizado (Multi-stage y No-Root)
 Verificación de que el contenedor no corre como root.
-./capturas/02_whoami_appuser.png
+![Verificación de usuario no-root en el contenedor](./capturas/02_whoami_appuser.png)
 
 ### 3. Docker Compose Configurado
 Servicios levantados. Nota que `db` no expone el puerto al host y `web` está saludable.
-./capturas/03_docker_ps.png
+![Servicios levantados con Docker Compose](./capturas/03_docker_ps.png)
 
 ### 4. Health Check Implementado
 Endpoint `/api/health/` verificando la conexión a la base de datos.
-./capturas/04_health_check.png
+![Endpoint de health check verificando conexión a BD](./capturas/04_health_check.png)
 
 ### 5. Despliegue Validado (Endpoints y Recursos)
 Prueba desde Postman o Navegador de la API.
-./capturas/05_postman_products.png
+![Prueba de endpoints de la API](./capturas/05_postman_products.png)
 
 Consumo de recursos de los contenedores.
-./capturas/06_docker_stats.png
+![Consumo de recursos con docker stats](./capturas/06_docker_stats.png)
 
 Logs de Gunicorn mostrando peticiones exitosas.
-./capturas/07_docker_logs.png
+![Logs de Gunicorn](./capturas/07_docker_logs.png)
 
 ### 6. Prueba de Escalado (Limitación de Puerto)
 Evidencia del error esperado al intentar escalar sin un balanceador de carga.
-./capturas/08_escalado_error.png
+![Error esperado al intentar escalar sin balanceador](./capturas/08_escalado_error.png)
