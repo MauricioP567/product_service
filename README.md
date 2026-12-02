@@ -122,6 +122,7 @@ python-dotenv could not parse statement
 Solución aplicada: El archivo .env tenía un formato incorrecto o caracteres BOM. Se solucionó guardándolo estrictamente en UTF-8 sin BOM y eliminando comillas en los valores.
 
 
+## Evidencias
 ### 1. Proyecto Django Funcional
 Estructura del proyecto y archivos principales en VS Code.
 ![Estructura del proyecto y archivos principales en VS Code](./capturas/01_estructura.png)
